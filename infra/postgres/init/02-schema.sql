@@ -12,6 +12,7 @@ CREATE TABLE users (
     provider       VARCHAR(32)   NOT NULL DEFAULT 'email',
     height         FLOAT         NULL,
     weight         FLOAT         NULL,
+    diabetes_type  VARCHAR(10)   NOT NULL DEFAULT 'NONE',
     is_medicated   BOOLEAN       NOT NULL DEFAULT false,
     target_low     INT           NOT NULL DEFAULT 70,
     target_high    INT           NOT NULL DEFAULT 140,
@@ -32,6 +33,7 @@ COMMENT ON COLUMN users.email          IS '이메일 (Unique)';
 COMMENT ON COLUMN users.provider       IS '로그인 방식 email/kakao/google';
 COMMENT ON COLUMN users.height         IS '키 (cm)';
 COMMENT ON COLUMN users.weight         IS '체중 (kg)';
+COMMENT ON COLUMN users.diabetes_type  IS '당뇨 유형 NONE/TYPE1/TYPE2';
 COMMENT ON COLUMN users.is_medicated   IS '당뇨약/인슐린 복용 여부';
 COMMENT ON COLUMN users.target_low     IS '목표 혈당 하한 (mg/dL)';
 COMMENT ON COLUMN users.target_high    IS '목표 혈당 상한 (mg/dL)';

@@ -1,42 +1,10 @@
 {
   "agent": "postmeal",
-  "triggered_at": "2026-05-05 01:05:08",
-  "message": "회의 끝나셨나요? 잠깐 일어나서 스트레칭이라도 해볼까요? 😊",
+  "triggered_at": "2026-05-05 14:21:47",
+  "message": "점심 드신 지 한 시간 됐네요! 잠깐 일어나서 가볍게 스트레칭 해볼까요? 🌿",
   "display_trace": null,
   "turns": 3,
   "tool_calls": [
-    {
-      "name": "get_notification_history",
-      "input": {
-        "hours": 4
-      },
-      "result": {
-        "hours": 4,
-        "notifications": [
-          {
-            "id": "notif_001",
-            "sent_at": "2026-05-03 08:05",
-            "type": "오늘의 혈당 전략",
-            "message": "오늘 점심 가볍게 가봐요!",
-            "user_action": "clicked"
-          },
-          {
-            "id": "notif_002",
-            "sent_at": "2026-05-03 14:00",
-            "type": "식후 활동 유도",
-            "message": "10분만 걸어볼까요?",
-            "user_action": "ignored"
-          },
-          {
-            "id": "notif_003",
-            "sent_at": "2026-05-03 07:10",
-            "type": "오늘의 혈당 전략",
-            "message": "어제 잠이 조금 부족했어요. 오늘 점심은 메뉴를 한 번 확인해볼까요? 🍃",
-            "user_action": "clicked"
-          }
-        ]
-      }
-    },
     {
       "name": "get_meals",
       "input": {
@@ -63,7 +31,7 @@
       "name": "get_glucose",
       "input": {
         "start_time": "2026-05-04T11:30:00",
-        "end_time": "2026-05-04T13:30:00"
+        "end_time": "2026-05-04T13:00:00"
       },
       "result": {
         "readings": [
@@ -78,10 +46,6 @@
           {
             "time": "2026-05-04 13:00",
             "glucose_mg_dl": 165
-          },
-          {
-            "time": "2026-05-04 13:30",
-            "glucose_mg_dl": 180
           }
         ],
         "averages": {
@@ -94,25 +58,51 @@
     {
       "name": "get_steps",
       "input": {
-        "start_time": "2026-05-04T12:00:00",
-        "end_time": "2026-05-04T13:30:00"
+        "start_time": "2026-05-04T12:30:00",
+        "end_time": "2026-05-04T13:00:00"
       },
       "result": {
-        "start_time": "2026-05-04 12:00",
-        "end_time": "2026-05-04 13:30",
-        "total_steps": 64,
+        "start_time": "2026-05-04 12:30",
+        "end_time": "2026-05-04 13:00",
+        "total_steps": 23,
         "periods": [
           {
             "start": "2026-05-04 12:30",
             "end": "2026-05-04 13:00",
             "steps": 23,
             "period_minutes": 30
+          }
+        ]
+      }
+    },
+    {
+      "name": "get_notification_history",
+      "input": {
+        "hours": 24
+      },
+      "result": {
+        "hours": 24,
+        "notifications": [
+          {
+            "id": "notif_001",
+            "sent_at": "2026-05-03 08:05",
+            "type": "오늘의 혈당 전략",
+            "message": "오늘 점심 가볍게 가봐요!",
+            "user_action": "clicked"
           },
           {
-            "start": "2026-05-04 13:00",
-            "end": "2026-05-04 13:30",
-            "steps": 41,
-            "period_minutes": 30
+            "id": "notif_002",
+            "sent_at": "2026-05-03 14:00",
+            "type": "식후 활동 유도",
+            "message": "10분만 걸어볼까요?",
+            "user_action": "ignored"
+          },
+          {
+            "id": "notif_003",
+            "sent_at": "2026-05-03 07:10",
+            "type": "오늘의 혈당 전략",
+            "message": "어제 잠이 조금 부족했어요. 오늘 점심은 메뉴를 한 번 확인해볼까요? 🍃",
+            "user_action": "clicked"
           }
         ]
       }
@@ -120,11 +110,11 @@
     {
       "name": "send_notification",
       "input": {
-        "message": "회의 끝나셨나요? 잠깐 일어나서 스트레칭이라도 해볼까요? 😊"
+        "message": "점심 드신 지 한 시간 됐네요! 잠깐 일어나서 가볍게 스트레칭 해볼까요? 🌿"
       },
       "result": {
         "status": "sent",
-        "message": "회의 끝나셨나요? 잠깐 일어나서 스트레칭이라도 해볼까요? 😊"
+        "message": "점심 드신 지 한 시간 됐네요! 잠깐 일어나서 가볍게 스트레칭 해볼까요? 🌿"
       }
     }
   ]
